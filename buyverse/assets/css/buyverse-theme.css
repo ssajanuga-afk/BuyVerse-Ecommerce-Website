@@ -1,0 +1,601 @@
+/* ==========================================================================
+   BuyVerse.lk - Dark Professional Electronics E-Commerce Theme
+   Primary Brand Color: #0a2f5b
+   Preserves existing TemplateMo/Bootstrap layout while elevating UI & UX
+   ========================================================================== */
+
+:root {
+  --bv-primary: #0a2f5b;
+  --bv-primary-dark: #071f3d;
+  --bv-primary-light: #134785;
+  --bv-accent: #0ea5e9;
+  --bv-accent-soft: #38bdf8;
+  --bv-dark: #0b1320;
+  --bv-dark-surface: #111c2e;
+  --bv-surface: #f4f7fb;
+  --bv-border: #dce4f0;
+  --bv-text: #1e293b;
+  --bv-muted: #64748b;
+  --bv-success: #16a34a;
+  --bv-danger: #dc2626;
+  --bv-warning: #d97706;
+}
+
+/* Override aggressive global 18px rule from legacy templatemo.css */
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Roboto', sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  color: var(--bv-text);
+  background-color: #f8fafc;
+}
+
+p, a, label, input, select, textarea, button, li, div, span {
+  font-family: 'Roboto', sans-serif;
+}
+
+body p, body li, body a, body label, body input, body div {
+  font-size: inherit !important;
+  font-weight: inherit;
+}
+
+.h1, h1 { font-size: clamp(1.75rem, 3vw, 2.5rem) !important; font-weight: 700 !important; }
+.h2, h2 { font-size: clamp(1.35rem, 2.2vw, 1.85rem) !important; font-weight: 600 !important; }
+.h3, h3 { font-size: 1.2rem !important; font-weight: 600 !important; }
+
+/* Primary Brand Color Overrides */
+.text-bv-primary,
+.text-success {
+  color: var(--bv-primary) !important;
+}
+
+.bg-bv-primary,
+.bg-success {
+  background-color: var(--bv-primary) !important;
+}
+
+.bg-bv-dark {
+  background: linear-gradient(135deg, #071526 0%, #0a2f5b 100%) !important;
+}
+
+.btn-primary,
+.btn-success {
+  background-color: var(--bv-primary) !important;
+  border-color: var(--bv-primary) !important;
+  color: #ffffff !important;
+  font-weight: 500 !important;
+  font-size: 0.95rem !important;
+  padding: 0.55rem 1.25rem;
+  border-radius: 0.5rem;
+  transition: all 0.25s ease;
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+  background-color: var(--bv-primary-light) !important;
+  border-color: var(--bv-primary-light) !important;
+  color: #ffffff !important;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(10, 47, 91, 0.28);
+}
+
+.btn-outline-bv {
+  border: 1.5px solid var(--bv-primary);
+  color: var(--bv-primary);
+  background: transparent;
+  font-weight: 500;
+  font-size: 0.95rem !important;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.2rem;
+}
+
+.btn-outline-bv:hover {
+  background-color: var(--bv-primary);
+  color: #ffffff !important;
+}
+
+.btn-accent {
+  background-color: var(--bv-accent);
+  border-color: var(--bv-accent);
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.btn-accent:hover {
+  background-color: #0284c7;
+  color: #ffffff !important;
+}
+
+/* Top Nav & Main Navbar */
+#templatemo_nav_top {
+  background-color: var(--bv-dark) !important;
+  font-size: 0.85rem !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.bv-navbar {
+  background-color: #ffffff;
+  border-bottom: 2px solid rgba(10, 47, 91, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.bv-navbar .navbar-brand.logo {
+  color: var(--bv-primary) !important;
+  font-weight: 800 !important;
+  font-size: 1.65rem !important;
+  letter-spacing: -0.5px;
+}
+
+.bv-navbar .logo-dot {
+  color: var(--bv-accent);
+}
+
+#templatemo_main_nav .nav-link {
+  color: var(--bv-text) !important;
+  font-weight: 500 !important;
+  font-size: 0.95rem !important;
+  padding: 0.5rem 0.9rem !important;
+  border-radius: 0.375rem;
+}
+
+#templatemo_main_nav .nav-link:hover,
+#templatemo_main_nav .nav-link.active {
+  color: var(--bv-primary) !important;
+  background-color: rgba(10, 47, 91, 0.07);
+}
+
+.nav-link:hover::after {
+  display: none;
+}
+
+/* Hero Carousel */
+#template-mo-buyverse-hero-carousel {
+  background: linear-gradient(135deg, #061324 0%, #0a2f5b 55%, #124076 100%) !important;
+  color: #ffffff;
+}
+
+#template-mo-buyverse-hero-carousel .carousel-item {
+  min-height: 26rem;
+}
+
+#template-mo-buyverse-hero-carousel .carousel-indicators li {
+  background-color: var(--bv-accent-soft) !important;
+}
+
+#template-mo-buyverse-hero-carousel .carousel-control-next i,
+#template-mo-buyverse-hero-carousel .carousel-control-prev i {
+  color: var(--bv-accent-soft) !important;
+}
+
+.bv-hero-img {
+  max-height: 310px;
+  object-fit: contain;
+  border-radius: 1rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Search Bar Banner */
+.bv-search-strip {
+  background-color: var(--bv-dark-surface);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Category Cards */
+.bv-category-card {
+  background: #ffffff;
+  border: 1px solid var(--bv-border);
+  border-radius: 0.85rem;
+  padding: 1.25rem;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  height: 100%;
+}
+
+.bv-category-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--bv-primary);
+  box-shadow: 0 12px 26px rgba(10, 47, 91, 0.12);
+}
+
+.bv-category-card img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 0.65rem;
+}
+
+/* Product Cards */
+.bv-product-card {
+  background: #ffffff;
+  border: 1px solid var(--bv-border);
+  border-radius: 0.85rem;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.bv-product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(10, 47, 91, 0.13);
+}
+
+.bv-product-img-wrap {
+  position: relative;
+  background-color: #0b192c;
+  height: 210px;
+  overflow: hidden;
+}
+
+.bv-product-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.bv-product-card:hover .bv-product-img-wrap img {
+  transform: scale(1.04);
+}
+
+.bv-badge-offer {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #dc2626;
+  color: #fff;
+  font-size: 0.75rem !important;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+}
+
+.bv-badge-stock {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 0.72rem !important;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+}
+
+.bv-product-card .card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  padding: 1.1rem;
+}
+
+.bv-product-title {
+  color: var(--bv-text);
+  font-weight: 600 !important;
+  font-size: 1.02rem !important;
+  text-decoration: none;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.bv-product-title:hover {
+  color: var(--bv-primary);
+}
+
+.bv-price {
+  color: var(--bv-primary);
+  font-weight: 700 !important;
+  font-size: 1.1rem !important;
+}
+
+.bv-old-price {
+  color: var(--bv-muted);
+  text-decoration: line-through;
+  font-size: 0.85rem !important;
+}
+
+/* Dark Professional Sections */
+.bv-dark-section {
+  background: linear-gradient(135deg, #071526 0%, #0d2444 100%);
+  color: #f8fafc;
+}
+
+.bv-dark-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.85rem;
+  color: #f8fafc;
+}
+
+/* Footer */
+#tempaltemo_footer {
+  background-color: var(--bv-dark) !important;
+  color: #cbd5e1;
+  font-size: 0.92rem !important;
+}
+
+#tempaltemo_footer .logo {
+  color: #ffffff !important;
+}
+
+#tempaltemo_footer a:hover {
+  color: var(--bv-accent-soft) !important;
+}
+
+/* Forms & Validation */
+.form-control,
+.form-select {
+  font-size: 0.95rem !important;
+  border-radius: 0.5rem;
+  border: 1px solid #cbd5e1;
+  padding: 0.55rem 0.85rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--bv-primary);
+  box-shadow: 0 0 0 0.2rem rgba(10, 47, 91, 0.2);
+}
+
+.form-label {
+  font-size: 0.9rem !important;
+  font-weight: 500 !important;
+  color: var(--bv-text);
+}
+
+.invalid-feedback {
+  display: block;
+  font-size: 0.82rem !important;
+  color: var(--bv-danger);
+}
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+  border-color: var(--bv-danger) !important;
+}
+
+/* Pagination */
+.pagination .page-link {
+  color: var(--bv-primary);
+  font-size: 0.92rem !important;
+}
+
+.pagination .page-item.active .page-link,
+.pagination .page-link.active {
+  background-color: var(--bv-primary) !important;
+  border-color: var(--bv-primary) !important;
+  color: #ffffff !important;
+}
+
+/* Customer & Admin Dashboard Layout */
+.bv-dashboard-banner {
+  background: linear-gradient(135deg, #071930 0%, #0a2f5b 100%);
+  color: #ffffff;
+  padding: 2.25rem 0;
+}
+
+.bv-stat-card {
+  background: #ffffff;
+  border: 1px solid var(--bv-border);
+  border-left: 4px solid var(--bv-primary);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  box-shadow: 0 2px 10px rgba(10, 47, 91, 0.06);
+  height: 100%;
+}
+
+.bv-stat-card .stat-value {
+  font-size: 1.65rem !important;
+  font-weight: 700 !important;
+  color: var(--bv-primary);
+}
+
+.bv-stat-card .stat-label {
+  font-size: 0.85rem !important;
+  color: var(--bv-muted);
+}
+
+/* Admin Panel Shell */
+.bv-admin-body {
+  background-color: #f1f5f9;
+  min-height: 100vh;
+}
+
+.bv-admin-sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #071526 0%, #0a2f5b 100%);
+  color: #e2e8f0;
+  flex-shrink: 0;
+}
+
+.bv-admin-sidebar .nav-link {
+  color: #cbd5e1 !important;
+  font-size: 0.92rem !important;
+  padding: 0.65rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 0.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.bv-admin-sidebar .nav-link:hover,
+.bv-admin-sidebar .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #ffffff !important;
+}
+
+.bv-admin-topbar {
+  background: #ffffff;
+  border-bottom: 1px solid var(--bv-border);
+  padding: 0.85rem 1.5rem;
+}
+
+.bv-toast-container {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  z-index: 1080;
+}
+
+.table th {
+  font-size: 0.85rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--bv-primary) !important;
+  background-color: #f8fafc !important;
+}
+
+.table td {
+  font-size: 0.92rem !important;
+  vertical-align: middle;
+}
+
+@media (max-width: 991.98px) {
+  #template-mo-buyverse-hero-carousel .carousel-item {
+    min-height: auto;
+  }
+  .bv-admin-sidebar {
+    min-height: auto;
+  }
+}
+
+/* ==========================================================================
+   Trusted Global Brands Carousel Section (Homepage)
+   ========================================================================== */
+.bv-brands-section {
+  width: 100%;
+  background-color: #eef4fa;
+  border-top: 1px solid #dce6f2;
+  border-bottom: 1px solid #dce6f2;
+}
+
+.bv-brands-heading {
+  color: var(--bv-primary) !important;
+  font-size: clamp(1.9rem, 3.2vw, 2.65rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em;
+}
+
+.bv-brands-subtitle {
+  color: #64748b;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1rem !important;
+  line-height: 1.6;
+}
+
+.bv-brands-carousel-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.bv-brands-viewport {
+  overflow: hidden;
+  flex: 1 1 auto;
+  padding: 0.5rem 0;
+}
+
+.bv-brands-track {
+  display: flex;
+  align-items: center;
+  will-change: transform;
+}
+
+.bv-brand-slide {
+  flex: 0 0 50%;
+  padding: 0.5rem 0.75rem;
+  box-sizing: border-box;
+}
+
+@media (min-width: 576px) {
+  .bv-brand-slide {
+    flex: 0 0 33.3333%;
+    padding: 0.5rem 1rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .bv-brand-slide {
+    flex: 0 0 25%;
+    padding: 0.5rem 1.25rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .bv-brand-slide {
+    flex: 0 0 20%;
+    padding: 0.5rem 1.25rem;
+  }
+}
+
+.bv-brand-logo-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 76px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.75rem;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bv-brand-logo-link:hover {
+  background-color: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 6px 18px rgba(10, 47, 91, 0.08);
+}
+
+.bv-brand-logo-img {
+  max-width: 145px;
+  max-height: 48px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(0.92);
+  opacity: 0.65;
+  transition: filter 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+}
+
+.bv-brand-logo-link:hover .bv-brand-logo-img {
+  filter: grayscale(0%) contrast(1);
+  opacity: 1;
+  transform: scale(1.06);
+}
+
+.bv-brands-arrow {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: var(--bv-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(10, 47, 91, 0.08);
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.bv-brands-arrow:hover {
+  background-color: var(--bv-primary);
+  border-color: var(--bv-primary);
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.bv-brands-arrow:focus-visible {
+  outline: 2px solid var(--bv-accent);
+  outline-offset: 2px;
+}

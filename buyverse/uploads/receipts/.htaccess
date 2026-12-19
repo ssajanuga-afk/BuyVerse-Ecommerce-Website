@@ -1,0 +1,2 @@
+# Protect uploaded payment receipts from direct public web access
+Require all denied

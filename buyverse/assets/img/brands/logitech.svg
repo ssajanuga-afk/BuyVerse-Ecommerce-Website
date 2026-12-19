@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 70" width="220" height="70" role="img" aria-label="Logitech">
+  <g transform="translate(22, 16)">
+    <path d="M0 30 L0 6 L6 6 L6 30 Z" fill="#00b8fc"/>
+    <circle cx="19" cy="21" r="9" fill="none" stroke="#00b8fc" stroke-width="5.5"/>
+    <path d="M35 14 A9 9 0 1 1 35 28 L43 28 L43 32 A9 9 0 0 1 27 34" fill="none" stroke="#00b8fc" stroke-width="5.5"/>
+    <text x="52" y="29" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#1e293b">logitech</text>
+  </g>
+</svg>

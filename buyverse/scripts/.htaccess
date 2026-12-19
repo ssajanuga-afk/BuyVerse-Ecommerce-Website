@@ -1,0 +1,2 @@
+# Block all HTTP requests to CLI setup scripts
+Require all denied

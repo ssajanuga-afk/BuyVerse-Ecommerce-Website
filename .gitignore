@@ -1,0 +1,25 @@
+# Local environment & secret configuration
+buyverse/config/env.php
+config/env.php
+.env
+.env.*
+
+# Uploaded product images & payment receipts (keep folders via .gitkeep)
+buyverse/uploads/products/*
+!buyverse/uploads/products/.gitkeep
+buyverse/uploads/receipts/*
+!buyverse/uploads/receipts/.gitkeep
+!buyverse/uploads/receipts/.htaccess
+
+# Temporary, cache, and OS/IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.swp
+cache/
+tmp/
+.vscode/
+.idea/
